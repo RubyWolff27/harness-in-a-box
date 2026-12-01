@@ -2,10 +2,19 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without changing how existing ones work.
 
-## Unreleased
+## v3.0.3 (1 Dec 2026)
 
+Patch: December 2026 freshness for Gemini Beta, GPT-6.2, Space, Dots seats and Claude connectors; pin stays tag-only.
+
+- **Gemini overlay:** status Beta; Tasks free in AU and named countries from 17 Nov; playbooks are Skills (Customize, SKILL.md); routines use the home Task toggle. Archetype stays B.
+- **CHOOSER:** checked 1 Dec 2026; Gemini Always on / Cost / Australia / Beta updated from official notes; Dots cost names Business Standard or Premium.
+- **ChatGPT features:** GPT-6.2 (chat from 23 Nov; Astra/Sol preview in Work and Codex from 17 Nov); Library becomes Space; Dots seats aligned with the help page (checked 1 Dec 2026); Gemini Tasks free wording matches the 17 Nov note.
+- **Memory notes:** Library becomes Space; Drive-in-Space marked not verified.
+- **Business integrations:** Claude Xero path is Plugins (filter: Connectors); ChatGPT Xero cites the official read-only plugin; Shopify and HubSpot noted as Claude Skills over MCP (beta), guides still not yet written.
+- **Sources:** checked December 2026; Gemini official pages plus Xero plugin and Skills over MCP links added.
 - **Board:** link the standalone [Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair) starter kit from `core/board/HUMAN-BOARD.md`, `core/board/README.md`, `lanes/FULL.md` and the business edition's board of digital directors.
 - **Citations:** `HUMAN-BOARD.md` now cites Cheng et al. (2026, *Science*) and Nemeth, Brown and Rogers (2001, devil's advocate versus authentic dissent) correctly.
+- Pin remains tag-only (`v3.0.3`). Do not cut the tag until Ruby says yes. Lite timing still about 30 minutes (untested).
 
 ## v3.0.2 (21 Nov 2026)
 
