@@ -2,7 +2,7 @@
 
 **If you already pay for one of these, use that one.** The kit works on all of them, and there is no single "best" pick. Switching costs more than the differences below.
 
-Checked 21 Nov 2026 against each company's own help pages (links in `core/SOURCES.md`). Prices are in US dollars unless stated; check the current plans page in your country before you pay.
+Checked 1 Dec 2026 against each company's own help pages (links in `core/SOURCES.md`). Prices are in US dollars unless stated; check the current plans page in your country before you pay.
 
 ## Three questions
 
@@ -12,13 +12,13 @@ Checked 21 Nov 2026 against each company's own help pages (links in `core/SOURCE
 
 ## The options (neutral comparison)
 
-| | Always on? | Cost to start | Where it lives | In Australia (21 Nov 2026) | Kit path status |
+| | Always on? | Cost to start | Where it lives | In Australia (1 Dec 2026) | Kit path status |
 |---|---|---|---|---|---|
-| **ChatGPT dot** | Yes: its own cloud computer, keeps working between chats | ChatGPT Pro or Business Premium; rolling out to selected Plus accounts | ChatGPT apps (desktop and mobile) | Yes, rolling out (not in the EEA, UK or Switzerland) | Beta |
+| **ChatGPT dot** | Yes: its own cloud computer, keeps working between chats | ChatGPT Pro, or Business Standard or Premium; rolling out to selected Plus accounts | ChatGPT apps (desktop and mobile) | Yes, rolling out (not in the EEA, UK or Switzerland) | Beta |
 | **ChatGPT (chat or Project)** | Partly: scheduled tasks run on time, but it can't keep your documents updated by itself | Free works; Plus (about US$20 a month) gives 5 scheduled tasks | ChatGPT apps and web | Yes | Beta |
 | **Claude** | Partly: scheduled tasks run in the cloud with your connectors | Pro (US$20 a month, or US$200 a year) for scheduled tasks | Claude apps and web | Yes | Beta |
 | **Claude Duet** | Yes | Pro, Max or Ultra | Claude Duet phone app | **No.** US-only research preview with a waitlist | Watch |
-| **Gemini (Tasks mode)** | Reported to work in its own isolated cloud machine | Reported free for eligible users from 17 Nov 2026 | Gemini apps and web | Reported yes | Draft |
+| **Gemini (Tasks mode)** | Yes: Tasks run in the background, including recurring routines | Free in Australia (and the US, India, Canada, Japan and Korea) from 17 Nov 2026; limits may apply | Gemini apps and web | Yes | Beta |
 | **Grok Bot** | Yes: its own cloud computer, routines run while your laptop is closed | Included with a paid Cursor plan, or link a SuperGrok subscription | Desktop, phone, Slack, X | Yes | Beta |
 | **Muse (Meta)** | Yes: its own cloud computer (Muse Secure VM), reminders and recurring tasks | Free with a weekly usage limit; Power $20 and Maximum $100 a month on Meta's help page (currency not stated; Australian prices not published) | iPhone, Android, muse.ai, Mac app; WhatsApp chat reported | Yes, since 17 Nov 2026 | Beta |
 | **Messaging-native (e.g. Instinct)** | Yes, inside iMessage / WhatsApp / calls | Invite-only at launch (Instinct); other products vary | Phone messaging apps | Instinct AU availability undocumented (unverified) | Watch (`archetypes/D-messaging-native.md`) |

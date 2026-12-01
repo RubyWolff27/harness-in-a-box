@@ -1,6 +1,6 @@
 # Sources
 
-Every link below was opened and checked in **October 2026**. OpenAI's help pages change often; if one has moved, search the title on help.openai.com.
+Every link below was opened and checked in **December 2026**. OpenAI's help pages change often; if one has moved, search the title on help.openai.com.
 
 ## Start here: the four videos
 
@@ -49,6 +49,7 @@ Bonus: [Tiago Forte, Building a Second Brain, Talks at Google](https://www.youtu
 | Data controls | https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt |
 | Exporting your data | https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data |
 | ChatGPT release notes (all the recent changes) | https://help.openai.com/en/articles/6825453-chatgpt-release-notes |
+| Getting started with your dot | https://help.openai.com/en/articles/20001530-getting-started-with-your-dot |
 | Study mode | https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt |
 | ChatGPT Voice | https://help.openai.com/en/articles/20001274-chatgpt-voice |
 | Finances in ChatGPT (US only) | https://help.openai.com/en/articles/20001222-finances-in-chatgpt |
@@ -103,7 +104,7 @@ The study, work, money, investment and daily-interest-brief skills are templates
 - Shared Bots: https://docs.x.ai/grok-bot/shared-bots
 - Agent email (email-triggered routines): https://cursor.com/help/grok-bot/agent-email
 
-## Claude (path 2, Anthropic's own pages, as of October 2026)
+## Claude (path 2, Anthropic's own pages, as of December 2026)
 
 - Plans and pricing: https://claude.com/pricing
 - What is the Pro plan (usage limits): https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
@@ -113,6 +114,8 @@ The study, work, money, investment and daily-interest-brief skills are templates
 - Use skills in Claude: https://support.claude.com/en/articles/12512180-use-skills-in-claude
 - How to create custom skills (SKILL.md, ZIP format): https://support.claude.com/en/articles/12512198-how-to-create-custom-skills
 - Create custom skills (docs): https://claude.com/docs/skills/how-to
+- Manage plugins, skills and connectors from one Plugins page: https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
+- Skills over MCP (beta; Shopify, HubSpot and others): https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
 - Google Workspace connectors (Drive, Gmail, Calendar; Docs, Sheets and Slides beta): https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
 - Google Drive connector (docs): https://claude.com/docs/connectors/google/drive
 - Notion connector: https://claude.com/connectors/notion
@@ -182,4 +185,9 @@ The study, work, money, investment and daily-interest-brief skills are templates
 - Official: Skills and routines. https://docs.x.ai/grok-bot/skills-routines-and-automations
 
 ## Gemini
-- Press: 9to5Google, "You can now assign Gemini tasks for free in six countries", 17 Nov 2026. https://9to5google.com/2026/11/17/gemini-tasks-free/ (Google's own help pages not yet read.)
+- Official: Gemini Apps release notes (Tasks free in AU and US, India, Canada, Japan and Korea from 17 Nov 2026). https://gemini.google/release-notes/
+- Official: About the transition from Gems to skills (SKILL.md under Customize). https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills
+- Press: 9to5Google, "You can now assign Gemini tasks for free in six countries", 17 Nov 2026. https://9to5google.com/2026/11/17/gemini-tasks-free/
+
+## Business connectors
+- Official: Xero plugin for ChatGPT (read-only). https://openai.com/business/plugins/xero/

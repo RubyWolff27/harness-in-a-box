@@ -33,7 +33,7 @@ Grok Bot has a Xero plugin that can read and write invoices, contacts, reports a
 
 Xero publishes a connector for Claude. Per Xero, it is **read-only** (Claude can view data but cannot change your books), free to add, works on free or paid Claude plans, and needs an active Xero subscription. It connects to one organisation at a time.
 
-1. In Claude, open **Settings > Connectors** (the connectors directory) and find **Xero**.
+1. In Claude, open **Plugins** (filter: Connectors) and find **Xero**.
 2. Click **Connect** and sign in with your Xero login.
 3. Choose the organisation and click **Allow**.
 4. Add the guardrails below to your harness project instructions anyway, so the rule travels with you if you later add a write-capable tool.
@@ -45,9 +45,9 @@ Xero publishes a connector for Claude. Per Xero, it is **read-only** (Claude can
 
 ### Option 3: ChatGPT (Xero app)
 
-Xero announced in September 2026 that its plugin is live in ChatGPT, across Chat, Work and Codex, covering profit and loss, balance sheet, invoices and bills (blog.xero.com, Sep 2026). It is read-only. Availability depends on your ChatGPT plan, region and workspace settings, so check first. If you use ChatGPT Dots, connect it the same way: dots use your ChatGPT apps and permissions. The menu path below is unverified.
+OpenAI lists an official read-only ChatGPT Xero plugin (https://openai.com/business/plugins/xero/): profit and loss, cash position, outstanding invoices and related summaries, with links back to Xero. Availability depends on your ChatGPT plan, region and workspace settings, so check first. If you use ChatGPT Dots, connect it the same way: dots use your ChatGPT apps and permissions. Exact click path may vary by surface; if the steps below do not match what you see, ask ChatGPT where Plugins or Apps live now.
 
-1. In ChatGPT, open **Settings > Apps** (or the apps directory) and search for **Xero**. If it is not listed for your account, use the export fallback below.
+1. In ChatGPT, open **Plugins** (or **Settings > Apps**) and search for **Xero**. If it is not listed for your account, use the export fallback below.
 2. Click **Connect**, sign in with your Xero login, choose the organisation and allow access.
 3. Read what the app says it can do. If it lists any action that changes data, apply the guardrails below and keep it to questions only.
 4. Add the guardrails to your `My Harness` project instructions.

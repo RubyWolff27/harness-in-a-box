@@ -1,6 +1,6 @@
 # What ChatGPT can and can't do for your harness
 
-Checked against OpenAI's own help pages and release notes as of **October 2026**. ChatGPT changes often, and features depend on your plan, country and app version, so if something here doesn't match what you see, trust what you see and check the linked page. Links are in `SOURCES.md`.
+Checked against OpenAI's own help pages and release notes as of **December 2026**. ChatGPT changes often, and features depend on your plan, country and app version, so if something here doesn't match what you see, trust what you see and check the linked page. Links are in `SOURCES.md`.
 
 Labels used: **Verified** means OpenAI's own page says so. **Not verified** means I couldn't confirm it; test it yourself.
 
@@ -12,7 +12,7 @@ Labels used: **Verified** means OpenAI's own page says so. **Not verified** mean
 | **Project instructions** | Instructions that apply to every chat in a project and override your Custom Instructions inside it. | Master prompt (bootstrap) | All plans with Projects | Verified |
 | **Custom Instructions** | Applies to every chat. Settings > Personalization. | Master prompt (short version) | Free and Go: 1,500 characters. Plus, Pro, Business, Enterprise, Edu: 5,000. | Verified |
 | **Memory** | Saved memories, reference chat history and a memory summary you can read and correct. Settings > Personalization > Memory. Temporary Chat doesn't create or update memories. | Memory (convenience copy) | Controls vary by plan and region | Verified |
-| **Apps (connectors), including Google Drive** | Live access to files your Google account can open: search, read Docs, Sheets and Slides, and (with permission) create or update files. ChatGPT may ask you to confirm actions. Connect under Settings > Apps. On Plus and above (web), Drive files also show in **Library** so you can @mention them in any chat. | Tools; Drive is the memory home and document vault | Depends on plan, country and settings. Personal accounts get **live access only**: individual Drive sync (indexing) is no longer available. | Verified |
+| **Apps (connectors), including Google Drive** | Live access to files your Google account can open: search, read Docs, Sheets and Slides, and (with permission) create or update files. ChatGPT may ask you to confirm actions. Connect under Settings > Apps. On Plus and above (web), **Library** becomes **Space** (rolling out to Plus from 20 Nov); @mention Drive files from Space where available. Drive-in-Space is **not verified**. | Tools; Drive is the memory home and document vault | Depends on plan, country and settings. Personal accounts get **live access only**: individual Drive sync (indexing) is no longer available. | Verified for Drive app; Drive-in-Space not verified |
 | **Gmail app** | Read email in chat when connected. Some paid plans can trigger a scheduled task from a new Gmail message. | Tools for inbox triage | Depends on plan | Verified (OpenAI's Memory and Work help pages name Gmail as a connected app) |
 | **Google Calendar app** | Read your calendar in chat when connected. Multiple Google accounts supported. | Tools for daily plan, meeting prep and race-weekend reminders | Plus and above for multiple accounts | Verified (release notes, 28 August and 23 September 2026). Connect under Settings > Apps. |
 | **Work** | ChatGPT's agent for longer, multi-step jobs that end in a finished deliverable. In the desktop app it can use local files and apps with your permission. Replaced "agent mode", which OpenAI says is no longer available. | The loop, for big jobs | All plans on desktop; Plus, Pro, Business, Enterprise and Edu on web and mobile | Verified |
@@ -21,20 +21,23 @@ Labels used: **Verified** means OpenAI's own page says so. **Not verified** mean
 | **Plugins** | Installable bundles of skills and apps. Replacing custom GPTs. | Skills and tools, later | Directory visible on all plans; Free and Go can't use plugin extensions | Verified |
 | **Custom GPTs** | Saved assistants with instructions and files. | Not used in this kit | **Don't build new ones.** OpenAI's FAQ says creation of new custom GPTs ends on 26 October 2026 (planned) and custom GPTs retire on 11 December 2026, migrating to plugins. Custom actions don't transfer. | Verified |
 | **Study mode** | Tutoring that asks questions, gives hints and checks understanding instead of handing over answers. Turn on with `@study` or + > Study. | Study partner | All plans, web, iOS and Android. **Not available in Projects, GPTs or Temporary Chats**, so use a regular chat for pure tutoring. | Verified |
-| **Flashcards and quizzes** | Interactive flashcards (flip, mark right or wrong, saved to Library) and in-chat quizzes. | Study partner | All plans, web and mobile | Verified (release notes, 20 August and 23 September 2026) |
+| **Flashcards and quizzes** | Interactive flashcards (flip, mark right or wrong, saved to Space; Library becomes Space) and in-chat quizzes. | Study partner | All plans, web and mobile | Verified (release notes, 20 August and 23 September 2026; Space rollout 20 Nov 2026) |
 | **Voice** | Real-time voice (GPT-Live-1 on Plus). Now works in Projects, with files, with plugins, and in Work. | Case discussion on the go; capture | Plus: up to 3 hours a day. Free: GPT-Live-1 mini. | Verified |
 | **Finances** | Connect bank accounts (through Plaid) for a spending, bills and net worth dashboard. | Money manager (optional) | **US only** as of October 2026. Can't move money or give advice. | Verified. If you're outside the US, the kit uses a Google Sheet instead. |
 | **Health** | Connect health records and Apple Health. | Coach seat (optional) | **US only**, 18 and over | Verified. Outside the US, skip it. |
-| **Models (GPT-6)** | GPT-6 with "Intelligent UI" (interactive charts, calculators, tools in the answer) rolled out from 9 October 2026. Plus gets GPT-6 Sol; Free and Go get GPT-6 Luna. Work and Codex use their own models (GPT-6 Sol, GPT-6.1 Sol rolling out). | Engine | Varies by plan | Verified |
-| **Dots** | Always-on agents with their own cloud computer that keep working between chats. | Recommended path for ChatGPT users who have it (see `../archetypes/overlays/chatgpt-dots.md`) | Pro, Business Premium, and rolling out to selected Plus accounts outside the EEA, UK and Switzerland; Enterprise, Edu and Healthcare | Verified (OpenAI Help Center, updated 20 Nov 2026). |
+| **Models (GPT-6.2)** | GPT-6.2 on Plus, Pro, Business and Enterprise from 23 Nov 2026. Work and Codex offer GPT-6.2 Astra and Sol in preview from 17 Nov. Free and Go model unverified. | Engine | Varies by plan | Verified for Plus/Pro/Business/Enterprise chat and for Work/Codex preview; Free/Go not verified |
+| **Dots** | Always-on agents with their own cloud computer that keep working between chats. | Recommended path for ChatGPT users who have it (see `../archetypes/overlays/chatgpt-dots.md`) | Pro, Business Standard or Premium, and rolling out to selected Plus accounts outside the EEA, UK and Switzerland, plus Enterprise, Edu and Healthcare | Verified (https://help.openai.com/en/articles/20001530-getting-started-with-your-dot, checked 1 Dec 2026). |
 | **Codex** | OpenAI's coding agent, in the desktop app and elsewhere. Can work in local folders and reads an `AGENTS.md` file for instructions. | Optional, for the curious | Included on all plans; Codex Cloud on paid plans | Verified |
 | **Data controls** | "Improve the model for everyone" on or off; export your data; Temporary Chat. | Guardrails | Self-service export on Free, Go, Plus and Pro | Verified |
 | **Multi-factor authentication** | Authenticator app, push, SMS or WhatsApp, or passkey. Settings > Security and login. | Guardrails | All accounts; options vary | Verified |
 
-## What changed in the last few weeks (re-as of October 2026)
+## What changed in the last few weeks (re-as of December 2026)
 
 | Change | Date | What it means for this kit |
 |---|---|---|
+| **GPT-6.2 in chat; Astra and Sol in Work/Codex** | 17 and 23 Nov 2026 | Chat on Plus/Pro/Business/Enterprise can use GPT-6.2 from 23 Nov. Work and Codex offer GPT-6.2 Astra and Sol in preview from 17 Nov. Free/Go model unverified. |
+| **Library becomes Space** | 20 Nov 2026 | Space replaces Library for accounts with access; rolling out to Plus. Drive-in-Space not verified. |
+| **Dots seats** | Checked 1 Dec 2026 | Pro, Business Standard or Premium, selected Plus outside the EEA, UK and Switzerland, plus Enterprise, Edu and Healthcare. |
 | **ChatGPT Work replaced agent mode** | 13 July 2026 | Use Work for long jobs. "Agent mode" is gone. Already reflected. |
 | **App Directory became the Plugin Directory** | 13 July 2026 | Browse **Plugins**; connect accounts under **Settings > Apps**. Existing connections unaffected. |
 | **Custom GPTs retiring** | Announced 11 September 2026 | New GPT creation ends 26 October 2026 (planned); retirement 11 December 2026. This kit never used GPTs: skills in a Project do the job. |
@@ -42,12 +45,12 @@ Labels used: **Verified** means OpenAI's own page says so. **Not verified** mean
 | **Flashcards, quizzes, study mode** | August and September 2026 | Built into the study partner template. Study mode isn't available inside Projects. |
 | **Scheduled tasks: sharing and app triggers** | 27 August 2026 | Shareable tasks; Gmail, Slack and GitHub triggers on Plus and above. Project tasks can't read project files. |
 | **Voice in Projects, with plugins and in Work** | August and September 2026 | Talk through a case or a board question hands-free. |
-| **GPT-6 and Intelligent UI** | 9 October 2026 | Answers may come back as interactive tables or calculators. Nothing to change. |
+| **GPT-6 and Intelligent UI** | 9 October 2026 | Answers may come back as interactive tables or calculators. Still useful background; see GPT-6.2 row above. |
 | **Finances and Health** | Expanding through October 2026 | US only. The money manager uses a Drive sheet so it works anywhere. |
 | **Pulse retired into scheduled tasks** | June 2026 | Daily briefs (like the daily interest brief) are scheduled tasks now. |
-| **Outside ChatGPT: Google's "Gemini agent"** | 8 October 2026 | A work agent for Google Workspace business customers, in private preview. Not for personal accounts yet. Google's consumer agent, Gemini Tasks (formerly Spark), is reported free in six countries including Australia as of 17 Nov 2026. Nothing to change; worth watching. |
+| **Outside ChatGPT: Google's "Gemini agent"** | 8 October 2026; Tasks free note 17 Nov 2026 | A work agent for Google Workspace business customers, in private preview. Not for personal accounts yet. Google's consumer Tasks in Gemini is free in Australia (and the US, India, Canada, Japan and Korea) from 17 Nov 2026; limits may apply. Nothing to change; worth watching. |
 
-## Memory layer: which tools ChatGPT Plus can read and write (as of October 2026)
+## Memory layer: which tools ChatGPT Plus can read and write (as of December 2026)
 
 | Tool | Read | Write | Plan and caveats | Status |
 |---|---|---|---|---|
