@@ -6,7 +6,7 @@ A standing group of advisers you can call on for any decision: one at a time for
 
 - **Priscilla Claman, HBR (2010):** "Forget mentors: employ a personal board of directors." Pick people who know more than you about something, are better than you at something, or see it differently. "Putting only buddies on your board won't help you grow."
 - **Higgins and Kram (2001), developmental networks:** people grow faster with several advisers who bring different kinds of help (career and personal support) than with one mentor.
-- **Shen and colleagues (2015), Business Horizons:** one mentor isn't enough in a mobile, complex career; assemble a personal board of advisors with distinct roles.
+- **Shen and colleagues (2015), MIT Sloan Management Review:** one mentor isn't enough in a mobile, complex career; assemble a personal board of advisors with distinct roles.
 - **Daniel Miessler's Council skill (PAI / LifeOS):** AI personas with distinct roles debate in rounds, respond to each other, then synthesise. He finds 4 to 6 well-briefed members beat many generic ones, which is why the board below has a **core** and **specialists** who join only when the topic needs them.
 - **Multi-agent debate research (Du and colleagues, 2023):** several model "voices" that critique each other reach better answers than one voice alone.
 - **Gary Klein's pre-mortem (HBR, 2007):** imagine it has failed and ask why. The Devil's advocate runs one every time.
@@ -41,11 +41,15 @@ This is the full menu. During setup your assistant asks about your life and pick
 
 The protocol is in `skills/personal-board/SKILL.md`, and the persona cards are in `board/personas.md`. Fill in the "About me" lines on each card during setup (your path guide, Week 3).
 
+## Pairing with a human board
+
+Your agentic board sharpens questions. Real people bring backing, lived experience and genuine disagreement. See [`HUMAN-BOARD.md`](HUMAN-BOARD.md) for a short guide to mapping the people you already lean on, spotting the gaps, and treating AI advisers as bridges (never substitutes) for capability gaps. That section is a stub; a full starter kit is coming soon in a standalone repository.
+
 ## Sources
 
 - Claman, P. (2010) "Forget Mentors: Employ a Personal Board of Directors", Harvard Business Review: https://hbr.org/2010/10/forget-mentors-employ-a-person
 - Higgins, M. and Kram, K. (2001) "Reconceptualizing Mentoring at Work: A Developmental Network Perspective", Academy of Management Review: https://doi.org/10.5465/amr.2001.4378023
-- Shen, Y. et al. (2015) "Assembling your personal board of advisors", Business Horizons: https://www.researchgate.net/publication/282328476_Assembling_your_personal_board_of_advisors
+- Shen, Y., Cotton, R.D. and Kram, K.E. (2015) "Assembling your personal board of advisors", MIT Sloan Management Review, 56(3), pp. 81-90: https://sloanreview.mit.edu/article/assembling-your-personal-board-of-advisors/
 - Miessler, D. Council skill, Personal AI Infrastructure (now LifeOS): https://github.com/danielmiessler/Personal_AI_Infrastructure
 - Du, Y. et al. (2023) "Improving Factuality and Reasoning in Language Models through Multiagent Debate": https://arxiv.org/abs/2305.14325
 - Klein, G. (2007) "Performing a Project Premortem", Harvard Business Review: https://hbr.org/2007/09/performing-a-project-premortem

@@ -78,6 +78,8 @@ Per platform:
 
 Read `core/board/README.md` and `core/board/personas.md`. **The Chair, the Contrarian and the Conscience always sit.** From the interview, suggest three to seven more seats from the menu (CFO, Investor, Mentor, Professor, Insider, Coach, Partner) or new ones that fit their life (for example "The Creative", "The Parent", "The Founder"), and let them choose. Drop the cards they don't want, write any new cards in the same format, then interview them briefly to fill each card's "About me" line, then save a **Board personas** Doc in `Harness` (with their yes) or give it as a paste-ready block. Demonstrate once: "Ask the Contrarian about [a real decision]."
 
+Also mention `core/board/HUMAN-BOARD.md` (a short stub): your agentic board sharpens questions, but real people bring backing, lived experience and genuine disagreement. That section helps them map the people they already lean on and spot the gaps. The full starter kit is coming soon in a standalone repository.
+
 ## F7. First run and hand-over
 
 Run the daily plan skill with them now. Then show this checklist with ticks and crosses:
