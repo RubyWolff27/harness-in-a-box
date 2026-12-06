@@ -43,7 +43,7 @@ The protocol is in `skills/personal-board/SKILL.md`, and the persona cards are i
 
 ## Pairing with a human board
 
-Your agentic board sharpens questions. Real people bring backing, lived experience and genuine disagreement. See [`HUMAN-BOARD.md`](HUMAN-BOARD.md) for a short guide to mapping the people you already lean on, spotting the gaps, and treating AI advisers as bridges (never substitutes) for capability gaps. That section is a stub; a full starter kit is coming soon in a standalone repository.
+Your agentic board sharpens questions. Real people bring backing, lived experience and genuine disagreement. See [`HUMAN-BOARD.md`](HUMAN-BOARD.md) for a short guide to mapping the people you already lean on, spotting the gaps, and treating AI advisers as bridges (never substitutes) for capability gaps. For the full kit, with templates, copy-and-paste seat prompts, the chair protocol and the tending rhythm, see [Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair).
 
 ## Sources
 
