@@ -41,7 +41,7 @@ Nothing is written to your memory home that you haven't approved. Each skill pro
 On ChatGPT:
 
 
-- **Google Docs (default):** ChatGPT finds and reads them live through the Google Drive app, or you @mention a Doc from Library. Ask "Open my Open loops doc" or "What did I decide about the car?". Scheduled tasks can use connected apps, but OpenAI's page names Gmail, Slack and GitHub as examples; test whether your morning brief can read the Open loops doc.
+- **Google Docs (default):** ChatGPT finds and reads them live through the Google Drive app, or you @mention a Doc from Space (Library becomes Space; Drive-in-Space is not verified). Ask "Open my Open loops doc" or "What did I decide about the car?". Scheduled tasks can use connected apps, but OpenAI's page names Gmail, Slack and GitHub as examples; test whether your morning brief can read the Open loops doc.
 - **Project files (ChatGPT calls this Sources):** your master prompt, skills and board cards (they rarely change) live here. Always works.
 - **Obsidian:** ChatGPT on web and phone **can't open the Obsidian folder on your computer**. Upload changed files weekly, paste notes, or use Work or Codex in the desktop app with the vault folder ("read only").
 

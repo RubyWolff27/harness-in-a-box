@@ -91,8 +91,8 @@ The catch: two assistants, two subscriptions, and you must be clear which one is
 ## Other tools I checked
 | Tool | ChatGPT read | ChatGPT write | Notes |
 |---|---|---|---|
-| Dropbox, Box | Yes (apps, live; in Library on Go and above) | "New write capabilities where supported" (release notes); not confirmed for personal accounts | Fine as file storage; not ideal for living memory notes |
-| OneDrive and SharePoint | SharePoint in Library; OneDrive not confirmed for personal accounts | Not verified | |
+| Dropbox, Box | Yes (apps, live; in Space on Go and above) | "New write capabilities where supported" (release notes); not confirmed for personal accounts | Fine as file storage; not ideal for living memory notes |
+| OneDrive and SharePoint | SharePoint in Space; OneDrive not confirmed for personal accounts | Not verified | |
 | OneNote | Plugin (beta) can find, summarise, create and update notes | Yes, through supported actions | Workable if you're a Microsoft person; Microsoft account requirements not checked |
 | GitHub | Yes (app) | Through Codex, not plain chat | Technical |
 | Evernote | Yes (Evernote's MCP server, beta) | Create notes (not edit existing) | Paid Evernote plans; added as a custom MCP connector |
