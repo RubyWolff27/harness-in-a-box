@@ -2,6 +2,10 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without changing how existing ones work.
 
+## Unreleased
+
+- **Board:** the unverified Claman "buddies" quote is replaced with a paraphrase. The debate claim now notes 2025 evidence that debate helps mainly across different models. `HUMAN-BOARD.md` links the Gem Alpha essay.
+
 ## v3.0.3 (1 Dec 2026)
 
 Patch: December 2026 freshness for Gemini Beta, GPT-6.2, Space, Dots seats and Claude connectors; pin stays tag-only.

@@ -4,11 +4,11 @@ A standing group of advisers you can call on for any decision: one at a time for
 
 ## Why a board, not one adviser
 
-- **Priscilla Claman, HBR (2010):** "Forget mentors: employ a personal board of directors." Pick people who know more than you about something, are better than you at something, or see it differently. "Putting only buddies on your board won't help you grow."
+- **Priscilla Claman, HBR (2010):** "Forget mentors: employ a personal board of directors." Pick people who know more than you about something, are better than you at something, or see it differently, not only people who already agree with you.
 - **Higgins and Kram (2001), developmental networks:** people grow faster with several advisers who bring different kinds of help (career and personal support) than with one mentor.
 - **Shen and colleagues (2015), MIT Sloan Management Review:** one mentor isn't enough in a mobile, complex career; assemble a personal board of advisors with distinct roles.
 - **Daniel Miessler's Council skill (PAI / LifeOS):** AI personas with distinct roles debate in rounds, respond to each other, then synthesise. He finds 4 to 6 well-briefed members beat many generic ones, which is why the board below has a **core** and **specialists** who join only when the topic needs them.
-- **Multi-agent debate research (Du and colleagues, 2023):** several model "voices" that critique each other reach better answers than one voice alone.
+- **Multi-agent debate research:** Du and colleagues (2023) found several model "voices" that critique each other can beat one voice. Later work (Zhang and colleagues, 2025) found debate often fails to beat simpler single-model methods unless the agents run on **different models**. So keep members independent, and where you can, put the Contrarian on a different AI model from the rest.
 - **Gary Klein's pre-mortem (HBR, 2007):** imagine it has failed and ask why. The Devil's advocate runs one every time.
 - **Independent views first:** each member answers before seeing the others, so the first voice doesn't anchor the rest. The chair synthesises last.
 
@@ -52,4 +52,5 @@ Your agentic board sharpens questions. Real people bring backing, lived experien
 - Shen, Y., Cotton, R.D. and Kram, K.E. (2015) "Assembling your personal board of advisors", MIT Sloan Management Review, 56(3), pp. 81-90: https://sloanreview.mit.edu/article/assembling-your-personal-board-of-advisors/
 - Miessler, D. Council skill, Personal AI Infrastructure (now LifeOS): https://github.com/danielmiessler/Personal_AI_Infrastructure
 - Du, Y. et al. (2023) "Improving Factuality and Reasoning in Language Models through Multiagent Debate": https://arxiv.org/abs/2305.14325
+- Zhang, H. et al. (2025) "If Multi-Agent Debate is the Answer, What is the Question?": https://arxiv.org/abs/2502.08788
 - Klein, G. (2007) "Performing a Project Premortem", Harvard Business Review: https://hbr.org/2007/09/performing-a-project-premortem

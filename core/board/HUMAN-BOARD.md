@@ -50,7 +50,7 @@ List what is missing, then sort each gap:
 
 ## The starter kit
 
-The full kit lives in its own repository: **[Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair)**. It takes about 30 minutes to set up and covers:
+The full kit lives in its own repository: **[Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair)**. The essay that walks through it, step by step with the evidence, is on Gem Alpha: [Two Boards, One Chair](https://gemalpha.app/editions/two-boards-one-chair). It takes about 30 minutes to set up and covers:
 
 - a human board map, a sponsor test and scripts for reconnecting with people you have lost touch with
 - five copy-and-paste agent seats (Challenger, Secretary, Strategist, Tutor, Rehearsal), each of which asks you questions before it answers and never gives a verdict
