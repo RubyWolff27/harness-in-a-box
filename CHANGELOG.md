@@ -2,6 +2,11 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without changing how existing ones work.
 
+## Unreleased
+
+- **Board:** link the standalone [Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair) starter kit from `core/board/HUMAN-BOARD.md`, `core/board/README.md`, `lanes/FULL.md` and the business edition's board of digital directors.
+- **Citations:** `HUMAN-BOARD.md` now cites Cheng et al. (2026, *Science*) and Nemeth, Brown and Rogers (2001, devil's advocate versus authentic dissent) correctly.
+
 ## v3.0.2 (21 Nov 2026)
 
 Patch: self-check 10 uses a real sample email; messaging-out clarification; archetype probe order; bare guide-link CI; Grok Full notes restored.

@@ -48,11 +48,19 @@ List what is missing, then sort each gap:
 
 **An agent never stands in for a sponsor, lived experience or your judgment.**
 
-## The checklist (to complete)
+## The starter kit
 
-This section is a stub. A full starter kit (templates, prompts and a step-by-step guide) is coming soon in a standalone repository: [link placeholder].
+The full kit lives in its own repository: **[Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair)**. It takes about 30 minutes to set up and covers:
 
-For now, the checklist:
+- a human board map, a sponsor test and scripts for reconnecting with people you have lost touch with
+- five copy-and-paste agent seats (Challenger, Secretary, Strategist, Tutor, Rehearsal), each of which asks you questions before it answers and never gives a verdict
+- the seven-step chair protocol, with a prompt for every step
+- a tending rhythm (weekly, monthly, quarterly, yearly) and a quarterly review prompt
+- four diagrams: the board table, the seating plan, the chair protocol and the tending rhythm
+
+Start with its README quickstart. It works for the personal edition on its own, and for the business edition next to the board of digital directors.
+
+## The checklist
 
 - [ ] I have mapped the people who already help me (work and life seats)
 - [ ] I have noted the gaps in my human board
@@ -64,5 +72,5 @@ For now, the checklist:
 
 - Higgins, M. and Kram, K. (2001) "Reconceptualizing Mentoring at Work: A Developmental Network Perspective", Academy of Management Review: https://doi.org/10.5465/amr.2001.4378023
 - Shen, Y., Cotton, R.D. and Kram, K.E. (2015) "Assembling your personal board of advisors", MIT Sloan Management Review, 56(3), pp. 81-90: https://sloanreview.mit.edu/article/assembling-your-personal-board-of-advisors/
-- Cheng, J.J. et al. (2026) "Sycophancy to Subterfuge: Investigating Reward Tampering in LLMs": https://arxiv.org/abs/2406.10162
-- Nemeth, C.J. et al. (2001) "The liberating role of conflict in group creativity: A study in two countries", European Journal of Social Psychology: https://doi.org/10.1002/ejsp.44
+- Cheng, M. et al. (2026) "Sycophantic AI decreases prosocial intentions and promotes dependence", Science: https://doi.org/10.1126/science.aec8352
+- Nemeth, C., Brown, K. and Rogers, J. (2001) "Devil's advocate versus authentic dissent: stimulating quantity and quality", European Journal of Social Psychology: https://doi.org/10.1002/ejsp.58

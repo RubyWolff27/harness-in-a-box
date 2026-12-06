@@ -8,6 +8,8 @@ metadata:
 
 Extends the personal board (`core/board/`) with business seats. Advisers are perspectives, not people. Pick three to five per question.
 
+Pair it with people. Digital directors sharpen the question, and a real adviser, accountant, mentor or peer owner tests it. For the human board map, the copy-and-paste seat prompts and the chair protocol, see the [Two Boards, One Chair starter kit](https://github.com/RubyWolff27/two-boards-one-chair).
+
 ## Seats
 | Seat | Asks |
 |---|---|

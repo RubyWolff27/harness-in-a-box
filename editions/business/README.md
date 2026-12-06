@@ -139,7 +139,7 @@ Run the quarterly skill review (part of periodic-review in core): which skills s
 | `skills/document-intake` | Sorts invoices, goods received notes, credit notes and more, with a cheap classifier step before any LLM |
 | `skills/cash-flow-manager` | Weekly cash position, 13-week forecast, debtor and creditor runs (drafts only) |
 | `skills/ecosystem-audit` | Maps the tools, data and handoffs in the business and finds the leaks |
-| `skills/board-of-digital-directors` | Advisers for the business with a think, plan, execute, loop-back protocol |
+| `skills/board-of-digital-directors` | Advisers for the business with a think, plan, execute, loop-back protocol. Pair with the human board in the [Two Boards, One Chair kit](https://github.com/RubyWolff27/two-boards-one-chair) |
 | `skills/digital-employee-mapping` | Ranks repeatable work by hours saved to decide what to hand off first |
 
 ## Integrations
