@@ -1,6 +1,6 @@
 # Sources
 
-Every link below was opened and checked in **December 2026**. OpenAI's help pages change often; if one has moved, search the title on help.openai.com.
+Every link below was opened and checked in **December 2026** (tool refresh 15 Dec 2026). OpenAI's help pages change often; if one has moved, search the title on help.openai.com.
 
 ## Start here: the four videos
 
@@ -37,8 +37,14 @@ Bonus: [Tiago Forte, Building a Second Brain, Talks at Google](https://www.youtu
 | Connecting app accounts | https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt |
 | Connected apps overview | https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt |
 | ChatGPT Work and Codex | https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex |
+| Chat and Work merged (14 Dec 2026) | https://learn.chatgpt.com/docs/whats-new/chat-and-work |
 | ChatGPT Work (plans) | https://chatgpt.com/work/ |
-| ChatGPT agent (now retired, replaced by Work) | https://help.openai.com/en/articles/11752874-chatgpt-agent |
+| ChatGPT agent (now retired, replaced by Work tools in chat) | https://help.openai.com/en/articles/11752874-chatgpt-agent |
+| GPT-6.3 Astra (Learn) | https://learn.chatgpt.com/docs/whats-new/gpt-63-astra |
+| Introducing GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra |
+| Meet Skydive | https://openai.com/index/meet-skydive |
+| Bringing dots to more people (2 Dec 2026) | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt |
+| ChatGPT Wallet purchases | https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet |
 | Scheduled tasks | https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt |
 | Skills in ChatGPT | https://help.openai.com/en/articles/20001066-skills-in-chatgpt |
 | Build skills (ChatGPT Learn) | https://learn.chatgpt.com/docs/build-skills |
@@ -58,7 +64,7 @@ Bonus: [Tiago Forte, Building a Second Brain, Talks at Google](https://www.youtu
 
 Not an OpenAI page: 9to5Mac on Gmail and Google Calendar accounts in ChatGPT (28 August 2026): https://9to5mac.com/2026/08/28/chatgpt-and-codex-now-support-multiple-gmail-and-google-calendar-accounts/
 
-Not OpenAI: Google Cloud, Gemini agent (8 October 2026): https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/ and TechCrunch's write-up: https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/
+Not OpenAI: Google consumer Gemini agent (14 Dec 2026 US; 15 Dec AU): https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent and https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/. Workspace business private preview (8 October 2026) remains a separate product: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/
 
 ## Memory layer (as of October 2026)
 
@@ -109,6 +115,8 @@ The study, work, money, investment and daily-interest-brief skills are templates
 - Plans and pricing: https://claude.com/pricing
 - What is the Pro plan (usage limits): https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
 - Where you can use Claude (supported countries): https://support.claude.com/en/articles/8461763-where-can-i-access-claude
+- Claude Duet out of research preview (10 December 2026): https://claude.com/changelog/claude-duet-out-of-research-preview
+- Get started with Claude Duet (153 countries; Australia listed; not EEA/UK/CH): https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 - Claude Duet announcement (21 October 2026): https://claude.com/resources/articles/claude-duet
 - Memory and chat search (project memory is separate): https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context
 - Use skills in Claude: https://support.claude.com/en/articles/12512180-use-skills-in-claude
@@ -171,20 +179,29 @@ The study, work, money, investment and daily-interest-brief skills are templates
 - Third-party: Sprites connector list, checked 18 Nov 2026. https://www.sprites.ai/muse/connectors
 
 ## ChatGPT
-- Official: Getting started with your dot (updated 20 Nov 2026; Plus rollout, regions). https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+- Official: Getting started with your dot (Plus and Pro 18+, worldwide including EEA/UK/CH; checked 15 Dec 2026). https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+- Official: Bringing dots to more people in ChatGPT (2 Dec 2026). https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- Official: Chat and Work are now in one place (14 Dec 2026). https://learn.chatgpt.com/docs/whats-new/chat-and-work
+- Official: GPT-6.3 Astra (11 Dec 2026). https://learn.chatgpt.com/docs/whats-new/gpt-63-astra
+- Official: Meet Skydive (14 Dec 2026). https://openai.com/index/meet-skydive
+- Official: Making purchases with ChatGPT Wallet. https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet
 - Official: Scheduled tasks in ChatGPT (limits by plan, project files, shared task links). https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
 - Official: Skills in ChatGPT (eligible plans). https://help.openai.com/en/articles/20001066-skills-in-chatgpt
 
 ## Claude
-- Official: Get started with Claude Duet (US-only research preview). https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- Official: Claude Duet out of research preview (10 Dec 2026). https://claude.com/changelog/claude-duet-out-of-research-preview
+- Official: Get started with Claude Duet (153 countries including Australia; not EEA/UK/CH). https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 - Official: Schedule recurring tasks in Claude Cowork. https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
 - Official: Manage plugins, skills, and connectors from one Plugins page. https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
 
 ## Grok Bot
 - Official: Grok Bot overview. https://docs.x.ai/grok-bot/overview
 - Official: Skills and routines. https://docs.x.ai/grok-bot/skills-routines-and-automations
+- Official: Grok Bot product changelog (1.11.1 Point and Chat / purchase auto-approve; 1.11.2 say yes in chat to approve). https://grok.com/product/bot/changelog
 
 ## Gemini
+- Official: The new Gemini agent is now rolling out in Australia (15 Dec 2026). https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/
+- Official: Meet the new Gemini agent (14 Dec 2026 US). https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent
 - Official: Gemini Apps release notes (Tasks free in AU and US, India, Canada, Japan and Korea from 17 Nov 2026). https://gemini.google/release-notes/
 - Official: About the transition from Gems to skills (SKILL.md under Customize). https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills
 - Press: 9to5Google, "You can now assign Gemini tasks for free in six countries", 17 Nov 2026. https://9to5google.com/2026/11/17/gemini-tasks-free/

@@ -75,3 +75,9 @@ Clean for merge after A1/A2.
 - No new editions, no extra skills beyond compile-loop, no multi-agent, no dashboard
 - Full-lane long guides remain thin; overlays are one-page by design
 - Website update after tag
+
+## Addendum: 15 Dec 2026 tool refresh
+
+Date: 15 Dec 2026. Scope: factual patch for release `v3.0.4` (draft PR only; no tag). Does not rewrite the 21 Nov audit above.
+
+What changed and why: public CHOOSER and overlays were wrong or stale on Claude Duet (now available in Australia, marked Beta), ChatGPT dots (Plus worldwide), Gemini (consumer Agent tab free in AU), ChatGPT Work (tools in every chat; shared Codex usage), and models (GPT-6.3 Astra). Approval warnings were added where vendors say scheduled runs, chat-yes, auto-approve or Wallet can act or spend. Only vendor-backed rows were updated; Instinct channel press and Gemini Agent archetype C remain for Ruby. Essay and site page updates are out of this repo.

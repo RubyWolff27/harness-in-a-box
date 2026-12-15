@@ -1,6 +1,6 @@
 # Overlay: Grok Bot
 
-Status: **Beta**. Checked against: docs.x.ai/grok-bot (Overview; Skills and routines), 21 Nov 2026. Archetype: **C**.
+Status: **Beta**. Checked against: docs.x.ai/grok-bot (Overview; Skills and routines) and https://grok.com/product/bot/changelog (1.11.1 and 1.11.2), 15 Dec 2026. Archetype: **C**.
 
 ## Menu names (Lite)
 
@@ -10,6 +10,8 @@ Status: **Beta**. Checked against: docs.x.ai/grok-bot (Overview; Skills and rout
 | Skills | Private skills on the Bot |
 | Routines | Bot name > Details > Routines (When to run, Test) |
 | Phone | Bot profile > Routines |
+| Approvals | Approval cards; saying yes in chat approves one open card (1.11.2). Purchase auto-approve can be turned on in chat (1.11.1): keep it off in week one |
+| Point and Chat (macOS) | Menu bar or keyboard shortcut: point at something on screen and ask in Quick Chat (1.11.1) |
 | Safe mode / storm | Pause every routine; apps read-only |
 | Email-triggered (Full, optional) | Settings > General > Email (mail.grokbot.com) |
 

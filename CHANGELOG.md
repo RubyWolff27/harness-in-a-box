@@ -2,9 +2,18 @@
 
 Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without changing how existing ones work.
 
-## Unreleased
+## v3.0.4 (15 Dec 2026)
 
-- **Board:** the unverified Claman "buddies" quote is replaced with a paraphrase. The debate claim now notes 2025 evidence that debate helps mainly across different models. `HUMAN-BOARD.md` links the Gem Alpha essay.
+Patch: vendor-backed factual refresh for Claude Duet, ChatGPT dots, Gemini Agent, GPT-6.3 Astra, Chat/Work merge and approval warnings. Pin stays tag-only.
+
+- **CHOOSER:** checked 15 Dec 2026. Duet available in Australia (Beta, not Ready); dots on Plus worldwide including EEA/UK/CH; Gemini Agent tab free in AU; trade-offs name chat-yes, auto-approve, scheduled runs that may not ask, and Wallet.
+- **ChatGPT features:** dots seats; Work tools in every chat with shared ChatGPT/Codex usage; GPT-6.3 Astra; Skydive; Wallet; consumer Gemini agent replaces Workspace-only note.
+- **Overlays:** Claude Duet Beta and scheduled-run approval warning; dots access; Gemini Agent tab (archetype B until AU test decides C); Grok Bot 1.11.1/1.11.2 chat-yes and auto-approve off in week one.
+- **Archetype C:** examples add Duet and Gemini Agent tab; week-one routines stay read-and-report when scheduled runs may act without asking.
+- **Sources:** primary vendor links for the rows above; check date 15 Dec 2026.
+- **Board (from Unreleased):** the unverified Claman "buddies" quote is replaced with a paraphrase. The debate claim now notes 2025 evidence that debate helps mainly across different models. `HUMAN-BOARD.md` links the Gem Alpha essay.
+- **Audit:** dated addendum on `docs/audits/AUDIT-v3.0.md` for this tool refresh.
+- Pin remains tag-only (`v3.0.4`). Do not cut the tag until Ruby says yes. Lite timing still about 30 minutes (untested).
 
 ## v3.0.3 (1 Dec 2026)
 
