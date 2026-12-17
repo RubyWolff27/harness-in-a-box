@@ -6,7 +6,7 @@ Setup gives them a working assistant. Growing makes it theirs. Instead of a seco
 
 ## The rules
 
-1. **One offer at a time.** At most one addition every three to four days. Never two in the same week. Never while you're still fixing something else.
+1. **One offer at a time.** At most one addition a week. Leave at least three to four days between offers. Never while you're still fixing something else.
 2. **Offer in one line, at a natural moment.** At the end of the morning brief or the weekly review, or when they say **"what's next"**: "Want me to add [thing]? It would [benefit, in their words]. Yes, not now, or never?" On archetype A (no schedules), offer only when they next chat or say "what's next".
 3. **Choose by signal, not by list order.** Use the menu below. If nothing fits yet, use the default order.
 4. **Do it, run it once, log it.** After a yes, follow the source file for that addition (it still needs the person's yes for each action, as `AGENTS.md` says). Run it once with them. Add one line under a **Growth log** heading in `My Harness`: `grow: [addition] | [date] | added`.

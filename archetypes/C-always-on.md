@@ -2,7 +2,7 @@
 
 **One sentence:** You have your own cloud computer, so routines and file work can continue while their laptop is closed.
 
-Examples: Grok Bot, ChatGPT dot, Muse.
+Examples: Grok Bot, ChatGPT dot, Muse, Claude Duet, Gemini Agent tab (Agent has always-on traits; archetype call after AU test).
 
 ## Capability defaults (Lite)
 
@@ -12,7 +12,7 @@ Examples: Grok Bot, ChatGPT dot, Muse.
 | Memory home | Google Docs in `Harness` when Drive is connected; else files on your computer exported monthly |
 | Playbooks | Private skills / Skills tab when available; always keep a Playbooks fallback in `My Harness` |
 | Routines | Create and **test** both Lite routines; confirm the schedule UI |
-| Approvals | Keep send, buy, post, delete behind ask / approval |
+| Approvals | Keep send, buy, post, delete behind ask / approval. Scheduled or background runs may act without a fresh ask on some products, so week-one routines stay read-and-report until trusted |
 | Safe mode / storm | Pause every routine on this computer; connectors read-only |
 
 ## Product overlay
