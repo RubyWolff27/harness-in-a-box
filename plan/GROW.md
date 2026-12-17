@@ -46,6 +46,6 @@ Setup gives them a working assistant. Growing makes it theirs. Instead of a seco
 
 Once the Full lane's pieces are all in place (split memory home, master prompt, goals, the other core playbooks, routines, personal board and edit ledger: `lanes/FULL.md` F1 to F8), run the Full checks in `checks/SELF-CHECK.md` and tell them in one line that they now have the full kit. Keep growing only if they want to.
 
-If the person ever says "do the whole Full lane now", stop this plan and run `lanes/FULL.md` in order instead.
+If the person ever says "do the Full lane now", stop this plan and run `lanes/FULL.md` in order instead.
 
 **Healthy when:** every addition was offered and accepted by the person, the Growth log shows what was kept and dropped, and they never had to open a kit file.

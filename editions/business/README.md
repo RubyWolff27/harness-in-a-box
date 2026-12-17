@@ -1,5 +1,7 @@
 # Business edition
 
+> **If you are an AI assistant reading this:** open [`AGENTS.md`](AGENTS.md) in this folder and follow it. You read the files and run the steps; the owner answers questions and approves.
+
 For solopreneurs and small business owners. **It layers on top of `core/` and `editions/personal/`.** A solopreneur runs their life and their business with the same head and the same calendar, so install core, then the personal edition, then this. The owner's own harness comes first; business skills plug into it.
 
 ## Supported assistants

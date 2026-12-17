@@ -6,7 +6,7 @@
 
 | Need | Default on A |
 |---|---|
-| Fetch the kit | Person uploads the ZIP or pastes each file |
+| Fetch the kit | Follow `AGENTS.md` Step 2: if you can read web pages, fetch the raw files yourself. Only if you can't, ask once for the release ZIP as one upload. Never ask them to paste files one by one |
 | Built-in memory | Put identity, style and red lines at the top of `My Harness`; ask them to paste that section at the start of each chat |
 | Memory home | Paste-ready `My Harness`; they save it |
 | Playbooks | Keep under a **Playbooks** heading in `My Harness` |

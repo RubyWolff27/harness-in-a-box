@@ -2,28 +2,17 @@
 
 A practical, reusable setup for running your week with **one AI assistant**, a **written-down memory** and a small **library of playbooks**. It runs on **Grok Bot, Claude or ChatGPT**: you choose. Everything is plain text files, so it moves to whatever comes next without starting again.
 
-No coding. No servers. Three 30-minute evenings to get going, then a few minutes a day.
+No coding. No servers. One paste, then a few minutes a day.
 
-## Start in 2 minutes
+## Start with one paste
 
-Paste the repo link and one prompt into your assistant, and it sets the harness up with you (it reads `AGENTS.md` and asks before it connects or creates anything). Swap in your own name and city, then pick your path:
+Paste this into your assistant (Grok Bot, Claude, ChatGPT or another that can read a web page), swapping in your own name and city. It reads `AGENTS.md` itself, interviews you one question at a time and asks before it connects or creates anything.
 
-**1. Grok Bot**
 ```text
-Set up my personal AI harness from https://github.com/RubyWolff27/harness-in-a-box/tree/v2.1.0. Clone it, read AGENTS.md first and follow it: interview me, create my Google Docs memory home, save the skills and create my routines. Ask before connecting accounts, writing documents or scheduling anything. I'm [name] in [city].
+Set me up properly using https://github.com/RubyWolff27/harness-in-a-box/tree/v3.1.1. Read AGENTS.md there yourself (raw: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.1/AGENTS.md) and follow it exactly. Don't send me off to read anything; ask me questions instead. I'm [name] in [city].
 ```
 
-**2. Claude**
-```text
-Set up my personal AI harness from https://github.com/RubyWolff27/harness-in-a-box. Read AGENTS.md first (raw link: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v2.1.0/AGENTS.md) and follow it for Claude. Ask before connecting accounts, writing documents or scheduling anything. I'm [name] in [city].
-```
-
-**3. ChatGPT**
-```text
-Set up my personal AI harness from https://github.com/RubyWolff27/harness-in-a-box. Read AGENTS.md first (raw link: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v2.1.0/AGENTS.md) and follow it for ChatGPT. Ask before connecting accounts, writing documents or scheduling anything. I'm [name] in [city].
-```
-
-**If it can't open the link:** on the repo page click **Code > Download ZIP**, upload the ZIP to the chat, and say "Read AGENTS.md in this ZIP and follow it." On Claude you can also add the repo to a project (project knowledge > + > GitHub). What each assistant can and can't do by itself is in `AGENTS.md`; the step-by-step guides are the fallback.
+**If it can't open the link:** download the ZIP (`https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.1.zip`), upload it to the chat and say "Read AGENTS.md in this ZIP and follow it."
 
 ## The idea in one minute
 
