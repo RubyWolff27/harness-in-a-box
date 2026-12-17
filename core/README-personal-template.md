@@ -142,7 +142,7 @@ On top of those, the kit has six **optional module templates**. During setup you
 
 Want something else? Ask for it: the skill-writer skill turns any job you repeat into a new playbook.
 
-## Quick start (about 30 minutes, untested)
+## Quick start
 
 1. Fastest: use a prompt from **Start in 2 minutes** above. By hand: read `../CHOOSER.md` and pick your path.
 2. Open that path's guide (`../archetypes/overlays/grok-bot.md`, `../archetypes/overlays/claude.md`, `../archetypes/overlays/chatgpt.md` or `../archetypes/overlays/muse.md`) and do **Evening 1 only**: lock the doors, set up the assistant with the eight core skills, run your first daily plan.

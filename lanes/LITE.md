@@ -1,16 +1,16 @@
-# Lite lane (about 30 minutes, untested)
+# Lite lane
 
 For the assistant: run these steps in order. Ask one question at a time. Each step ends with a **Done when** line; don't move on until it's true or the person says skip. Your **archetype** guide (and product overlay, if any) tells you *where* things go; this file tells you *what* to do.
 
-## L1. Lock the doors (3 minutes)
+## L1. Lock the doors
 
 1. Ask: "Is two-step sign-in on for this assistant account and for your Google or Microsoft account?" You can't check this yourself. If no, give them the one-line where-to (Google: myaccount.google.com > Security > 2-Step Verification) and carry on; mark it as a fail in the self-check if they don't do it.
-2. Ask them to paste or say their red lines. If they have none written, offer the kit's minimum list (`README.md`) and ask what to add.
+2. Ask them to paste or say their red lines. If they have none written, offer this minimum list and ask what to add: passwords, PINs, recovery codes, full card or bank numbers, ID and passport numbers, scans of ID, and other people's private details without their OK.
 3. Do the platform's permission step from your path guide (for example, on Muse: set approvals to Always ask before connecting anything).
 
 **Done when:** you can restate their red lines in one sentence, and the platform's approval setting is at its safest level.
 
-## L2. The short interview (10 minutes, 8 questions)
+## L2. The short interview (8 questions)
 
 Ask these one at a time. Accept "skip".
 
@@ -27,7 +27,7 @@ Then show a summary in under 150 words and ask them to correct it.
 
 **Done when:** they've said the summary is right.
 
-## L3. Create the memory home (5 minutes)
+## L3. Create the memory home
 
 Create **one** document called `My Harness` using memory schema v2 (`core/memory/SCHEMA-v2.md`):
 
@@ -44,7 +44,7 @@ Then save their name, time zone, style preferences and red lines in your **built
 
 **Done when:** they've opened `My Harness` themselves and it's accurate.
 
-## L4. Save three playbooks (5 minutes)
+## L4. Save three playbooks
 
 Tailor and save these three skills, in this order:
 
@@ -60,7 +60,7 @@ Run `daily-plan` once now with whatever you have.
 
 **Done when:** the three playbooks are saved (or stored as the fallback), and they've seen one daily plan.
 
-## L5. Connect the calendar, read-only (3 minutes, optional but recommended)
+## L5. Connect the calendar, read-only (optional but recommended)
 
 Ask: "May I connect your calendar, read-only, so the morning brief knows your day?" They sign in themselves. Tell them what to check on the permission screen. Set the connector to read-only or the strictest approval your platform offers. Email is optional in Lite; if they want it, read-only too.
 
@@ -70,7 +70,7 @@ Test: ask "What's on tomorrow?" and check it with them.
 
 **Done when:** the answer matches their calendar, or they've chosen to skip and paste their day instead.
 
-## L6. Two routines (4 minutes)
+## L6. Two routines
 
 **Risk contract (say this once in plain words).** A risky routine would combine three things: private data, untrusted content (email or the web), and messaging out. Each routine below must state which of those three it lacks. Default: both lack messaging out.
 
@@ -93,6 +93,6 @@ If this platform can't schedule: give them the two prompts and suggest a phone a
 
 ## L7. Self-check and hand over
 
-Run `checks/SELF-CHECK.md`, then `AGENTS.md` Step 5. Offer to save the first-week plan (`plan/FIRST-7-DAYS.md`) as daily reminders. Mention the **monthly five-minute drill**: once a month, export or download `My Harness`, say "safe mode" as a test, and re-run self-check items 1, 2 and 11. Point them at the weekly **error log** (`core/harness/error-log.md`, or an Error log heading in My Harness): one line per miss so compile and evals can learn.
+Run `checks/SELF-CHECK.md`, then `AGENTS.md` Step 5. Offer to save the first-week plan (`plan/FIRST-7-DAYS.md`) as daily reminders, and explain in one line that from day 8 you'll grow the setup one addition at a time (`plan/GROW.md`). Mention the **monthly five-minute drill**: once a month, export or download `My Harness`, say "safe mode" as a test, and re-run self-check items 1, 2 and 11. Point them at the weekly **error log** (`core/harness/error-log.md`, or an Error log heading in My Harness): one line per miss so compile and evals can learn.
 
 **Done when:** the self-check report card is shown, every required safety check passes (or the person knowingly accepts a fail), they know what happens tomorrow morning, and they have heard the monthly drill.

@@ -16,8 +16,8 @@ For the assistant: offer to save these as daily reminders at the time the person
 
 ## End of week: decide
 
-- **It felt useful:** start the Full lane next week (`plan/SETUP-SPRINT.md`).
+- **It felt useful:** keep growing. From day 8 the assistant offers one new thing at a time (`GROW.md`). Want everything at once instead? Say "do the Full lane now".
 - **It felt like noise:** tell it what to cut ("drop the brief on Mondays", "max five lines"). Run another Lite week.
-- **It didn't work at all:** file a stuck report (`README.md`) so the kit gets better, and keep your `My Harness` file; it moves with you.
+- **It didn't work at all:** ask the assistant to draft a stuck report for you to submit, so the kit gets better, and keep your `My Harness` file; it moves with you.
 
 **Done when:** after seven days, the brief feels written for you, and it remembers something you told it days ago without being reminded.

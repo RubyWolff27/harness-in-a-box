@@ -36,7 +36,7 @@ echo "== no en/em dashes on reader path =="
 mapfile -t READER < <(
   printf '%s\n' \
     AGENTS.md README.md CHOOSER.md STANDARD.md VERSION CHANGELOG.md \
-    lanes/LITE.md plan/FIRST-7-DAYS.md plan/SETUP-SPRINT.md \
+    lanes/LITE.md plan/FIRST-7-DAYS.md plan/SETUP-SPRINT.md plan/GROW.md \
     checks/SELF-CHECK.md checks/fixtures/README.md \
     checks/fixtures/sample-email.txt checks/fixtures/sample-web-note.txt \
     core/skills/daily-plan/SKILL.md core/skills/capture/SKILL.md \
@@ -69,6 +69,7 @@ from pathlib import Path
 roots = [
   Path('AGENTS.md'), Path('README.md'), Path('CHOOSER.md'), Path('STANDARD.md'),
   Path('lanes/LITE.md'), Path('plan/FIRST-7-DAYS.md'), Path('plan/SETUP-SPRINT.md'),
+  Path('plan/GROW.md'),
   Path('checks/SELF-CHECK.md'),
   Path('core/skills/daily-plan/SKILL.md'), Path('core/skills/capture/SKILL.md'),
   Path('core/skills/weekly-review/SKILL.md'), Path('core/memory/SCHEMA-v2.md'),
@@ -291,6 +292,30 @@ PY
 pin_rc=$?
 set -e
 if [[ $pin_rc -ne 0 ]]; then fail=1; fi
+
+echo "== (c) no setup time promises on the entry path =="
+set +e
+python3 - <<'PY2'
+import re, sys
+from pathlib import Path
+# v3.1.0: the kit makes no setup-time claims. The person answers questions; the assistant reads.
+files = ['README.md', 'AGENTS.md', 'lanes/LITE.md', 'lanes/FULL.md', 'plan/SETUP-SPRINT.md', 'plan/GROW.md']
+pat = re.compile(r'\b\d+\s+minutes?\b|\buntested\b', re.I)
+bad = []
+for f in files:
+  for i, line in enumerate(Path(f).read_text(encoding='utf-8').splitlines(), 1):
+    if pat.search(line):
+      bad.append(f'{f}:{i}: {line.strip()[:100]}')
+if bad:
+  print('FAIL: setup time promise found:')
+  for b in bad:
+    print(' ', b)
+  sys.exit(1)
+print(f'OK: no setup time promises in {len(files)} entry files')
+PY2
+time_rc=$?
+set -e
+if [[ $time_rc -ne 0 ]]; then fail=1; fi
 
 if [[ $fail -ne 0 ]]; then
   echo "CI reader checks FAILED"

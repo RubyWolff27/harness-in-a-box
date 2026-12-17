@@ -4,6 +4,19 @@ Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without
 
 ## Unreleased
 
+### v3.1.0 (draft, tag not cut)
+
+Minor: one paste and the assistant does all the reading (Approach A), then the kit grows with the person one addition at a time (Approach B). No setup-time promises anywhere.
+
+- **README:** rewritten around one paste line. Pick-your-assistant, lane table and the "before you start" checklist are gone from the reader's path; the assistant handles them.
+- **AGENTS.md:** new guardrail 9, "the person reads nothing": never send them to a kit file, never promise a duration. The assistant reads `CHOOSER.md` itself if asked about fit. Hand-over now runs the first week and introduces growing.
+- **New `plan/GROW.md`:** from day 8 the assistant offers one addition every three to four days, chosen by signal (meetings, repeated requests, goals, money, study and so on), logs it in a Growth log, checks after seven days whether it stays, and respects "not now", "never", "what's next" and "stop growing". Never raises autonomy. Adds up to the Full lane over time.
+- **Lite and Full lanes, setup sprint:** minute estimates removed. The red-lines minimum list now lives in `lanes/LITE.md` so the assistant doesn't point the person at the README. Full lane is reached gradually through `plan/GROW.md`, or in one go on request.
+- **STANDARD:** the volunteer test changes from "Lite in 45 minutes" to "Lite alone without opening a kit file".
+- **CI:** `plan/GROW.md` joins the reader path; new check (c) fails on minute estimates or "untested" in entry files.
+- Pin moves to `v3.1.0` in README and AGENTS. Do not cut the tag until Ruby says yes.
+
+
 - **Board:** the unverified Claman "buddies" quote is replaced with a paraphrase. The debate claim now notes 2025 evidence that debate helps mainly across different models. `HUMAN-BOARD.md` links the Gem Alpha essay.
 
 ## v3.0.3 (1 Dec 2026)
