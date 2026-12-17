@@ -4,7 +4,7 @@ This is the promise the kit makes, and the test every path guide must pass befor
 
 ## The five promises
 
-1. **A stranger finishes alone.** Someone with no help from the author finishes the Lite lane in 45 minutes or less on any Ready path.
+1. **A stranger finishes alone, without reading.** Someone with no help from the author finishes the Lite lane on any Ready path without opening a kit file: their assistant does the reading.
 2. **No improvising.** Every platform has its own path guide, checked against a dated version of that platform. The agent never has to guess a menu.
 3. **Every fork has a default.** Where something is uncertain (a connector may not exist, a feature may be rolling out), the guide says what to do by default and what to do if that fails.
 4. **Setup ends with a self-check.** The assistant must pass `checks/SELF-CHECK.md`. If it can't restate the red lines and the "it drafts, you send" rule in a fresh conversation, setup isn't finished.
@@ -14,7 +14,7 @@ This is the promise the kit makes, and the test every path guide must pass befor
 
 | Label | Meaning | Who can set it |
 |---|---|---|
-| **Ready** | Passed the volunteer test: at least 2 of 3 non-technical volunteers finished Lite alone in 45 minutes, on an account in Australia, within the last 90 days | Maintainer, after the test |
+| **Ready** | Passed the volunteer test: at least 2 of 3 non-technical volunteers finished Lite alone without opening a kit file, on an account in Australia, within the last 90 days | Maintainer, after the test |
 | **Beta** | Written from current official docs (and any tested third-party guides), ready for or awaiting volunteer testing | Maintainer |
 | **Draft** | Written from press reports or early notes only; official docs not yet checked line by line | Anyone |
 | **Watch** | The product isn't available to most readers yet. The guide says what will change when it is | Anyone |

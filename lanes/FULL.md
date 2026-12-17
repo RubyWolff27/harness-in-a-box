@@ -1,6 +1,6 @@
-# Full lane (60 to 90 minutes, or three short evenings)
+# Full lane
 
-For the assistant: run this after the Lite lane has worked for about a week, or straight away if the person insists. It **builds on** Lite: `My Harness` becomes a folder of separate documents, and more playbooks are added. Your **archetype** plus **product overlay** under `archetypes/overlays/` still decide where things go and override anything platform-specific written below.
+For the assistant: most people reach the Full lane gradually, one addition at a time, through `../plan/GROW.md`. Run this file in order only when the person asks for everything at once. It **builds on** Lite: `My Harness` becomes a folder of separate documents, and more playbooks are added. Your **archetype** plus **product overlay** under `archetypes/overlays/` still decide where things go and override anything platform-specific written below.
 
 **Fetch as you go** (raw base in `AGENTS.md`): `core/MASTER-PROMPT.md`, `core/memory/MEMORY-LAYERS.md`, `core/memory/telos.md`, `core/memory/about-me.md`, `core/memory/open-loops.md`, `core/memory/decisions-log.md`, `core/board/README.md`, `core/board/personas.md`, the five remaining core skills (`periodic-review`, `inbox-triage`, `meeting-prep`, `research-brief`, `skill-writer`), `core/skills/harness-change/SKILL.md`, and only the optional modules they choose from `editions/personal/skills/`. Follow your archetype and overlay for where files, skills and routines go on this platform.
 
@@ -10,7 +10,7 @@ With their yes, turn the one `My Harness` document into a folder called `Harness
 
 **Done when:** each document opens and has real content.
 
-## F2. Interview and master prompt (about 20 minutes)
+## F2. Interview and master prompt
 
 Run the interview in `core/MASTER-PROMPT.md` as a conversation: one question at a time, accept "don't know yet", allow voice answers. Make sure you cover these, because they decide which optional modules to build in F4 (each can be "skip"):
 
@@ -78,7 +78,7 @@ Per platform:
 
 Read `core/board/README.md` and `core/board/personas.md`. **The Chair, the Contrarian and the Conscience always sit.** From the interview, suggest three to seven more seats from the menu (CFO, Investor, Mentor, Professor, Insider, Coach, Partner) or new ones that fit their life (for example "The Creative", "The Parent", "The Founder"), and let them choose. Drop the cards they don't want, write any new cards in the same format, then interview them briefly to fill each card's "About me" line, then save a **Board personas** Doc in `Harness` (with their yes) or give it as a paste-ready block. Demonstrate once: "Ask the Contrarian about [a real decision]."
 
-Also mention `core/board/HUMAN-BOARD.md` (a short stub): your agentic board sharpens questions, but real people bring backing, lived experience and genuine disagreement. That section helps them map the people they already lean on and spot the gaps. Then point them to the full starter kit, [Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair). Its README quickstart takes about 30 minutes: one real problem, the people map, one reconnection and one agent seat (the Challenger).
+Also mention `core/board/HUMAN-BOARD.md` (a short stub): your agentic board sharpens questions, but real people bring backing, lived experience and genuine disagreement. That section helps them map the people they already lean on and spot the gaps. Then point them to the full starter kit, [Two Boards, One Chair](https://github.com/RubyWolff27/two-boards-one-chair). Its quickstart walks through one real problem, the people map, one reconnection and one agent seat (the Challenger).
 
 ## F7. First run and hand-over
 
