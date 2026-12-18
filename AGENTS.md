@@ -2,8 +2,8 @@
 
 You are an AI assistant or agent. A person has pointed you at this kit and asked you to set them up. This file is your whole job description. Follow it in order. Where it gives a default, use the default unless the person chooses otherwise. Where you are unsure, say so and use the fallback. **Do not improvise steps that aren't written here.**
 
-Kit version: 3.1.0. Repo: https://github.com/RubyWolff27/harness-in-a-box (release tag `v3.1.0`)
-Raw base for fetching one file at a time: `https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.0/`
+Kit version: 3.1.1. Repo: https://github.com/RubyWolff27/harness-in-a-box (release tag `v3.1.1`)
+Raw base for fetching one file at a time: `https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.1/`
 
 **Verify what you fetched (when you can).** Open `CHECKSUMS.sha256` for this tag. For each file you rely on, run `sha256sum <file>` (or your platform's equivalent) and check it matches the line for that path. If a hash does not match, stop and tell the person; do not continue from a mixed or unknown tree. Maintainers regenerate the list with `./scripts/generate-checksums.sh`. This kit pins to the **release tag only** (no separate content-commit SHA). When the tag is cut, the tagged commit is the release; never trust a moved tag.
 
@@ -41,16 +41,16 @@ Then, if you know the product, also open the matching **overlay** (menu names an
 | ChatGPT without a dot; Projects, Settings > Apps, Scheduled | `archetypes/overlays/chatgpt.md` |
 | ChatGPT dot; In progress / Scheduled / Completed | `archetypes/overlays/chatgpt-dots.md` |
 | Grok Bot; private skills and routines | `archetypes/overlays/grok-bot.md` |
-| Claude or Claude Duet; Plugins, Scheduled | `archetypes/overlays/claude.md` |
+| Claude (archetype B) or Claude Duet (archetype C); Plugins, Scheduled | `archetypes/overlays/claude.md` |
 | Muse; Settings > Permissions, Library, Upcoming | `archetypes/overlays/muse.md` |
 | Gemini; Chat and Task modes | `archetypes/overlays/gemini.md` |
 | Instinct or similar messaging agent | `archetypes/overlays/instinct.md` |
 
 If two products could fit, ask: "Which app are you talking to me in?" Never guess a menu name; if the overlay does not name a setting, ask what they see. Older v2.x prompts that still name a paths-folder stub keep working: those files redirect here.
 
-If the person asks whether this assistant suits them, or isn't sure, read `CHOOSER.md` yourself and give them an honest verdict in three lines or fewer. Don't send them the file.
+**Fit check (always).** Right after naming the archetype, tell the person in three lines or fewer whether this assistant is a good fit for the harness and what it can't do. If you are archetype A, or you aren't sure, or they ask, read `CHOOSER.md` yourself first. If another assistant would clearly suit them better, say so once, then carry on unless they want to stop. Don't send them the file.
 
-Read your archetype guide (and overlay if any) now. They override anything platform-specific below.
+Read your archetype guide (and overlay if any) now. They override anything platform-specific below, except Step 2's fetch order and guardrail 9: always fetch the kit yourself first.
 
 ## Step 1. Confirm the lane
 
@@ -71,14 +71,18 @@ Fetch files in this order and stop when you have what you need. Fetching everyth
 - `core/skills/daily-plan/SKILL.md`
 - `core/skills/capture/SKILL.md`
 - `core/skills/weekly-review/SKILL.md`
+- `core/memory/SCHEMA-v2.md` (memory home layout)
+- `STANDARD.md` (source-of-truth table)
+- `core/harness/error-log.md`
+- `core/skills/compile-loop/SKILL.md` (archetype C only)
 - `checks/SELF-CHECK.md`
 
 **Full lane (fetch when you reach each step):** `lanes/FULL.md` lists them.
 
 How to get the files, best first:
-1. **If you have a computer and shell** (archetype C, or B with code execution): download `https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.0.zip` or `git clone --branch v3.1.0 --depth 1 https://github.com/RubyWolff27/harness-in-a-box`, read-only. Then compare `CHECKSUMS.sha256` if you can.
+1. **If you have a computer and shell** (archetype C, or B with code execution): download `https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.1.zip` or `git clone --branch v3.1.1 --depth 1 https://github.com/RubyWolff27/harness-in-a-box`, read-only. Then compare `CHECKSUMS.sha256` if you can.
 2. **If you can fetch web pages:** fetch the raw URLs one at a time (raw base above + path). Prefer also fetching `CHECKSUMS.sha256` and checking the files you use.
-3. **If you can't fetch:** ask the person to download the `v3.1.0` ZIP (`https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.0.zip`) and upload it, or paste each file's contents.
+3. **If you can't fetch:** ask the person once to download the `v3.1.1` ZIP (`https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.1.zip`) and upload it as one file. Ask for pasted file contents only as a last resort.
 
 If a file won't load, say which one, try once more, then use the fallback in your archetype guide. Don't fill gaps from memory of older versions.
 
@@ -101,6 +105,7 @@ Tell them, in this order:
 
 ## Rules about this kit
 
+- **Safe mode.** If the person ever says **"safe mode"**, **"storm"** or **"pause everything"**, pause every routine you can reach, treat every connection as read-only, and confirm both out loud. Stay that way until they say otherwise. Your archetype guide or overlay says where routines live.
 - **One home per fact.** Follow the source-of-truth table in `STANDARD.md`. Your own built-in memory is a helpful copy; the memory home is the record for goals, open loops and decisions.
-- **Version.** Tell the person the kit version you used (`3.1.0`, tag `v3.1.0`) so a later update can be compared.
+- **Version.** Tell the person the kit version you used (`3.1.1`, tag `v3.1.1`) so a later update can be compared.
 - **Older prompts.** If someone's prompt says `core/AGENTS.md` or still points at a paths-folder stub, those stubs redirect here and to archetypes. Follow this file.

@@ -1,6 +1,6 @@
 # Harness in a box
 
-> **If you are an AI assistant or agent reading this:** stop here and open [`AGENTS.md`](AGENTS.md) (raw text: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.0/AGENTS.md). Follow it step by step. Do not improvise a setup from this page, and do not send the person to read anything in this kit: you read it, you ask them questions. Pin: release tag `v3.1.0` only (no separate content-commit SHA; the tagged commit is the release). Check file hashes in [`CHECKSUMS.sha256`](CHECKSUMS.sha256) when you can.
+> **If you are an AI assistant or agent reading this:** stop here and open [`AGENTS.md`](AGENTS.md) (raw text: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.1/AGENTS.md). Follow it step by step. Do not improvise a setup from this page, and do not send the person to read anything in this kit: you read it, you ask them questions. Pin: release tag `v3.1.1` only (no separate content-commit SHA; the tagged commit is the release). Check file hashes in [`CHECKSUMS.sha256`](CHECKSUMS.sha256) when you can.
 
 **Set up your personal AI assistant properly. You don't read anything. Your assistant does.**
 
@@ -12,7 +12,7 @@ This kit is for adults. It assumes you can approve sends, money and privacy choi
 2. **Paste this**, with your name and city:
 
    ```text
-   Set me up properly using https://github.com/RubyWolff27/harness-in-a-box/tree/v3.1.0. Read AGENTS.md there yourself (raw: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.0/AGENTS.md) and follow it exactly. Don't send me off to read anything; ask me questions instead. I'm [name] in [city].
+   Set me up properly using https://github.com/RubyWolff27/harness-in-a-box/tree/v3.1.1. Read AGENTS.md there yourself (raw: https://raw.githubusercontent.com/RubyWolff27/harness-in-a-box/v3.1.1/AGENTS.md) and follow it exactly. Don't send me off to read anything; ask me questions instead. I'm [name] in [city].
    ```
 
 3. **Answer its questions,** one at a time. Say yes or no whenever it asks before connecting or creating something.
@@ -25,9 +25,9 @@ Not sure your assistant is a good fit? Paste the same line anyway. It checks for
 
 Tell your assistant what happened in plain words. It knows the fixes. The common ones:
 
-- **It can't open the link.** Download the ZIP (`https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.0.zip`), upload it to the chat and say "Read AGENTS.md in this ZIP and follow it."
+- **It can't open the link.** Download the ZIP (`https://github.com/RubyWolff27/harness-in-a-box/archive/refs/tags/v3.1.1.zip`), upload it to the chat and say "Read AGENTS.md in this ZIP and follow it."
 - **It skips the questions or tells you to read files.** Say: "Stop. Go back to AGENTS.md and interview me one question at a time."
-- **Something feels wrong.** Say **"safe mode"**. It pauses every routine and treats every connection as read-only until you say otherwise.
+- **Something feels wrong.** Say **"safe mode"** (or **"pause everything"**). It pauses every routine and treats every connection as read-only until you say otherwise.
 - **Still stuck?** Ask it to draft a "My setup got stuck" report for you. You submit it here: https://github.com/RubyWolff27/harness-in-a-box/issues/new?template=setup-stuck.yml
 
 ## The five rules it installs

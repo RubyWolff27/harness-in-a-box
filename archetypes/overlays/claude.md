@@ -1,6 +1,6 @@
 # Overlay: Claude (and Claude Duet)
 
-Status: **Beta**. Checked against: Claude Help Center (scheduled tasks, Plugins, Duet) and Claude Duet changelog, 15 Dec 2026. Archetype: **B**. Claude Duet itself: **Beta** (out of research preview; available in Australia and 152 other countries; not EEA/UK/CH).
+Status: **Beta**. Checked against: Claude Help Center (scheduled tasks, Plugins, Duet) and Claude Duet changelog, 15 Dec 2026. Archetype: **B** for Claude in chat (Projects, Scheduled). Archetype: **C** for Claude Duet, which runs on its own cloud computer: read `archetypes/C-always-on.md` with this overlay. Claude Duet itself: **Beta** (out of research preview; available in Australia and 152 other countries; not EEA/UK/CH).
 
 ## Menu names (Lite)
 
@@ -12,11 +12,11 @@ Status: **Beta**. Checked against: Claude Help Center (scheduled tasks, Plugins,
 | Connectors | `+` > Connectors or Plugins |
 | Routines | **Scheduled** in the left sidebar (paid plans) |
 | Safe mode / storm | Pause every Scheduled item; connectors read-only |
-| Duet | iOS, Android, Mac or web at claude.ai/duet; inherits Claude memory, skills and connectors; keep weekly review |
+| Duet | Archetype C. iOS, Android, Mac or web at claude.ai/messages; inherits Claude memory, skills and connectors; keep weekly review |
 
 ## Claude Duet notes
 
-- Available on Pro, Max, Ultra and Team (Team turns on 17 Dec 2026; owners can enable sooner). Runs on its own cloud computer. Morning brief and check-ins are built in.
+- Available on Pro, Max, Ultra and Team (Team from 17 Dec 2026). Runs on its own cloud computer. Morning brief and check-ins are built in.
 - Designed to ask before important actions (send, pay), but Anthropic says it will not always ask first when it runs a task you have scheduled. Week one: keep routines read-and-report; leave standing "always allow" rules off until you trust them.
 - Purchases via Link or Shop Pay (US only for now on Pro/Max/Ultra) still ask before each buy.
 
@@ -31,4 +31,4 @@ Status: **Beta**. Checked against: Claude Help Center (scheduled tasks, Plugins,
 - Free plans have no scheduled tasks: give prompts and phone alarms.
 - Hands-free Doc writes in scheduled tasks are not fully tested.
 - Menu rename Customize to Plugins (Oct-Nov 2026); ask if a label moved.
-- Duet Ready status waits on an AU volunteer test (or Ruby's own trial). Kit status stays Beta until then.
+- Duet Ready status waits on an AU volunteer test (see `STANDARD.md`). Kit status stays Beta until then.

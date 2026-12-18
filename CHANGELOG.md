@@ -4,6 +4,20 @@ Versions follow `MAJOR.MINOR.PATCH`. Minor versions add guides or skills without
 
 ## Unreleased
 
+## v3.1.1 (unreleased, cut the tag on merge)
+
+Patch: fixes from a check of the gemalpha.app/harness page against the kit, so every promise on the page is backed by the kit.
+
+- **Claude Duet is archetype C.** The Claude overlay now says B for Claude in chat and C for Claude Duet; the old Claude path stub and the AGENTS overlay table say the same. Duet web address and Team date refreshed in the overlay and CHOOSER.
+- **One paste on chat-only too.** Archetype A no longer defaults to "upload the ZIP or paste each file". The assistant fetches the kit itself first; the ZIP is a single fallback upload. AGENTS.md now says archetype guides never override Step 2's fetch order or guardrail 9.
+- **Fit check by default.** Step 0 now always gives a short fit verdict after naming the archetype (reading `CHOOSER.md` when unsure), matching "paste the line anyway: it checks for you".
+- **Safe mode phrases.** "safe mode", "storm" and "pause everything" are defined once in AGENTS.md; README mentions "pause everything".
+- **Lite fetch list** now includes the files `lanes/LITE.md` relies on (memory schema, STANDARD, error log, compile loop on C).
+- **Business edition:** new `editions/business/AGENTS.md` so the assistant runs the install itself (fit and readiness check, interview, areas, first skill in shadow, security checklist). README points assistants to it.
+- **Stale pins and author traces:** v3.0.2 and v2.1.0 references updated to v3.1.1 (Instinct seed, SEED, HARNESS-EXPORT, core/AGENTS.md, UNKNOWN-AGENT, personal README template). Removed author-specific notes from the Claude and Gemini overlays.
+- **Wording:** GROW uses "do the Full lane now", matching the page and FIRST-7-DAYS.
+- Pin is `v3.1.1` in README and AGENTS (tag-only).
+
 ## v3.1.0 (2026-12-17)
 
 Minor: one paste and the assistant does all the reading (Approach A), then the kit grows with the person one addition at a time (Approach B). No setup-time promises anywhere. Also folds in the vendor-backed factual refresh and approval warnings that were drafted as v3.0.4.
